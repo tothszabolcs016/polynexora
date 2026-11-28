@@ -1,0 +1,2588 @@
+{
+    "user": {
+        "adamracz": {
+            "teljes_nev": "Rácz Ádám",
+            "nem": "ferfi",
+            "szuletesi_datum": "2000-11-07",
+            "lakhely": "Gödöllő",
+            "iskola": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+            "baratok": [
+                "katameszaros",
+                "zoltanlakatos",
+                "dorasipos",
+                "adelgal"
+            ],
+            "baratjeloles": [],
+            "jelszo_so": "77666105307e3dc90ddd1e9f66ca44e0",
+            "jelszo_hash": "778b02ed43da5d296b2475a8af41a44cdb626b3f00a74942e193488b47f20763438b19373ff2a7a24e482945febf8d9b18c370c90434d598b920e299b917b67f"
+        },
+        "benceolah": {
+            "teljes_nev": "Oláh Bence",
+            "nem": "ferfi",
+            "szuletesi_datum": "2003-05-08",
+            "lakhely": "Siófok",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "kinganagy",
+                "katameszaros",
+                "sarapapp",
+                "lilitorok"
+            ],
+            "baratjeloles": [
+                "benedekmolnar"
+            ]
+        },
+        "davidsimon": {
+            "teljes_nev": "Simon Dávid",
+            "nem": "ferfi",
+            "szuletesi_datum": "2007-05-09",
+            "lakhely": "Gödöllő",
+            "iskola": "Pannon Egyetem",
+            "baratok": [
+                "lilitorok",
+                "gretaszabo",
+                "lucamolnar",
+                "norbertkovacs",
+                "andrasmeszaros",
+                "kristofnemeth",
+                "milanszilagyi"
+            ],
+            "baratjeloles": []
+        },
+        "markpapp": {
+            "teljes_nev": "Papp Márk",
+            "nem": "ferfi",
+            "szuletesi_datum": "2005-04-20",
+            "lakhely": "Pécs",
+            "iskola": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+            "baratok": [
+                "kinganagy",
+                "petravarga",
+                "katameszaros",
+                "laurahorvath",
+                "zalanszabo",
+                "gergofeher",
+                "dorasipos"
+            ],
+            "baratjeloles": []
+        },
+        "leventehorvath": {
+            "teljes_nev": "Horváth Levente",
+            "nem": "ferfi",
+            "szuletesi_datum": "2000-12-28",
+            "lakhely": "Veszprém",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "floraolah",
+                "sarapapp",
+                "botondtorok"
+            ],
+            "baratjeloles": []
+        },
+        "matekiss": {
+            "teljes_nev": "Kiss Máté",
+            "nem": "ferfi",
+            "szuletesi_datum": "2000-10-15",
+            "lakhely": "Debrecen",
+            "iskola": "Szegedi Tudományegyetem",
+            "baratok": [
+                "danielfekete",
+                "viktorgal",
+                "noraszilagyi",
+                "zoltanlakatos"
+            ],
+            "baratjeloles": []
+        },
+        "gergofeher": {
+            "teljes_nev": "Fehér Gergő",
+            "nem": "ferfi",
+            "szuletesi_datum": "2003-04-25",
+            "lakhely": "Érd",
+            "iskola": "Debreceni Egyetem",
+            "baratok": [
+                "annakiss",
+                "viragfarkas",
+                "katameszaros",
+                "benedekmolnar",
+                "martinvarga",
+                "markpapp"
+            ],
+            "baratjeloles": [
+                "zoltanlakatos"
+            ]
+        },
+        "balazsnagy": {
+            "teljes_nev": "Nagy Balázs",
+            "nem": "ferfi",
+            "szuletesi_datum": "2003-01-28",
+            "lakhely": "Dunaújváros",
+            "iskola": "Pannon Egyetem",
+            "baratok": [],
+            "baratjeloles": [
+                "botondtorok",
+                "milanszilagyi"
+            ]
+        },
+        "danielfekete": {
+            "teljes_nev": "Fekete Dániel",
+            "nem": "ferfi",
+            "szuletesi_datum": "2000-05-11",
+            "lakhely": "Székesfehérvár",
+            "iskola": "Pannon Egyetem",
+            "baratok": [
+                "boglarkafekete",
+                "somabalogh",
+                "matekiss"
+            ],
+            "baratjeloles": []
+        },
+        "zoltanlakatos": {
+            "teljes_nev": "Lakatos Zoltán",
+            "nem": "ferfi",
+            "szuletesi_datum": "2007-07-28",
+            "lakhely": "Pécs",
+            "iskola": "Debreceni Egyetem",
+            "baratok": [
+                "sarapapp",
+                "hannajuhasz",
+                "adamracz",
+                "viragfarkas",
+                "matekiss"
+            ],
+            "baratjeloles": []
+        },
+        "petertakacs": {
+            "teljes_nev": "Takács Péter",
+            "nem": "ferfi",
+            "szuletesi_datum": "2002-05-03",
+            "lakhely": "Tatabánya",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "adelgal",
+                "boglarkafekete",
+                "emesebognar",
+                "zalanszabo",
+                "viviensimon",
+                "benedekmolnar"
+            ],
+            "baratjeloles": [
+                "andrasmeszaros"
+            ]
+        },
+        "andrasmeszaros": {
+            "teljes_nev": "Mészáros András",
+            "nem": "ferfi",
+            "szuletesi_datum": "2001-09-15",
+            "lakhely": "Szeged",
+            "iskola": "Szegedi Tudományegyetem",
+            "baratok": [
+                "kristofnemeth",
+                "viktorgal",
+                "gretaszabo",
+                "aronjuhasz",
+                "floraolah",
+                "martinvarga",
+                "kinganagy",
+                "davidsimon"
+            ],
+            "baratjeloles": []
+        },
+        "aronjuhasz": {
+            "teljes_nev": "Juhász Áron",
+            "nem": "ferfi",
+            "szuletesi_datum": "2007-12-29",
+            "lakhely": "Tatabánya",
+            "iskola": "Eötvös Loránd Tudományegyetem",
+            "baratok": [
+                "boglarkafekete",
+                "viragfarkas",
+                "andrasmeszaros",
+                "zsofialakatos",
+                "adelgal",
+                "viviensimon",
+                "somabalogh",
+                "annakiss",
+                "emesebognar"
+            ],
+            "baratjeloles": []
+        },
+        "kristofnemeth": {
+            "teljes_nev": "Németh Kristóf",
+            "nem": "ferfi",
+            "szuletesi_datum": "2001-06-06",
+            "lakhely": "Debrecen",
+            "iskola": "Eötvös Loránd Tudományegyetem",
+            "baratok": [
+                "andrasmeszaros",
+                "floraolah",
+                "petravarga",
+                "dorasipos",
+                "benedekmolnar",
+                "somabalogh",
+                "davidsimon"
+            ],
+            "baratjeloles": [
+                "boglarkafekete"
+            ]
+        },
+        "botondtorok": {
+            "teljes_nev": "Török Botond",
+            "nem": "ferfi",
+            "szuletesi_datum": "2002-03-10",
+            "lakhely": "Szeged",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "emesebognar",
+                "somabalogh",
+                "leventehorvath",
+                "gretaszabo",
+                "katameszaros"
+            ],
+            "baratjeloles": []
+        },
+        "milanszilagyi": {
+            "teljes_nev": "Szilágyi Milán",
+            "nem": "ferfi",
+            "szuletesi_datum": "2000-12-27",
+            "lakhely": "Tatabánya",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "viktorgal",
+                "davidsimon",
+                "martinvarga"
+            ],
+            "baratjeloles": []
+        },
+        "tamassipos": {
+            "teljes_nev": "Sipos Tamás",
+            "nem": "ferfi",
+            "szuletesi_datum": "2007-12-05",
+            "lakhely": "Érd",
+            "iskola": "Eötvös Loránd Tudományegyetem",
+            "baratok": [],
+            "baratjeloles": [
+                "laurahorvath"
+            ]
+        },
+        "gaborfarkas": {
+            "teljes_nev": "Farkas Gábor",
+            "nem": "ferfi",
+            "szuletesi_datum": "2001-04-25",
+            "lakhely": "Debrecen",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "sarapapp",
+                "benedekmolnar",
+                "gretaszabo",
+                "hannajuhasz",
+                "katameszaros"
+            ],
+            "baratjeloles": []
+        },
+        "norbertkovacs": {
+            "teljes_nev": "Kovács Norbert",
+            "nem": "ferfi",
+            "szuletesi_datum": "2007-08-19",
+            "lakhely": "Győr",
+            "iskola": "Eötvös Loránd Tudományegyetem",
+            "baratok": [
+                "dorasipos",
+                "viragfarkas",
+                "davidsimon",
+                "zitaracz",
+                "viviensimon"
+            ],
+            "baratjeloles": [
+                "zsofialakatos"
+            ]
+        },
+        "viktorgal": {
+            "teljes_nev": "Gál Viktor",
+            "nem": "ferfi",
+            "szuletesi_datum": "2004-07-18",
+            "lakhely": "Siófok",
+            "iskola": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+            "baratok": [
+                "annakiss",
+                "andrasmeszaros",
+                "alexandranemeth",
+                "benedekmolnar",
+                "milanszilagyi",
+                "matekiss",
+                "boglarkafekete"
+            ],
+            "baratjeloles": []
+        },
+        "martinvarga": {
+            "teljes_nev": "Varga Martin",
+            "nem": "ferfi",
+            "szuletesi_datum": "2006-07-05",
+            "lakhely": "Tatabánya",
+            "iskola": "Óbudai Egyetem",
+            "baratok": [
+                "lilitorok",
+                "kinganagy",
+                "katameszaros",
+                "viragfarkas",
+                "adelgal",
+                "andrasmeszaros",
+                "gergofeher",
+                "milanszilagyi"
+            ],
+            "baratjeloles": []
+        },
+        "benedekmolnar": {
+            "teljes_nev": "Molnár Benedek",
+            "nem": "ferfi",
+            "szuletesi_datum": "2006-05-31",
+            "lakhely": "Győr",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "sarapapp",
+                "gaborfarkas",
+                "viktorgal",
+                "zalanszabo",
+                "gergofeher",
+                "kristofnemeth",
+                "viviensimon",
+                "somabalogh",
+                "petertakacs",
+                "floraolah"
+            ],
+            "baratjeloles": [
+                "boglarkafekete",
+                "kinganagy"
+            ]
+        },
+        "zalanszabo": {
+            "teljes_nev": "Szabó Zalán",
+            "nem": "ferfi",
+            "szuletesi_datum": "2007-02-17",
+            "lakhely": "Budapest",
+            "iskola": "Debreceni Egyetem",
+            "baratok": [
+                "boglarkafekete",
+                "annakiss",
+                "dorasipos",
+                "benedekmolnar",
+                "petertakacs",
+                "markpapp",
+                "alexandranemeth"
+            ],
+            "baratjeloles": [
+                "rekatakacs",
+                "hannajuhasz"
+            ]
+        },
+        "rolandbognar": {
+            "teljes_nev": "Bognár Roland",
+            "nem": "ferfi",
+            "szuletesi_datum": "2004-10-09",
+            "lakhely": "Budapest",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "laurahorvath",
+                "noraszilagyi"
+            ],
+            "baratjeloles": []
+        },
+        "somabalogh": {
+            "teljes_nev": "Balogh Soma",
+            "nem": "ferfi",
+            "szuletesi_datum": "2005-04-11",
+            "lakhely": "Székesfehérvár",
+            "iskola": "Eötvös Loránd Tudományegyetem",
+            "baratok": [
+                "viragfarkas",
+                "fannikovacs",
+                "gretaszabo",
+                "botondtorok",
+                "aronjuhasz",
+                "kristofnemeth",
+                "benedekmolnar",
+                "danielfekete",
+                "zsofialakatos"
+            ],
+            "baratjeloles": [
+                "laurahorvath"
+            ]
+        },
+        "annakiss": {
+            "teljes_nev": "Kiss Anna",
+            "nem": "no",
+            "szuletesi_datum": "2007-04-29",
+            "lakhely": "Gödöllő",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "floraolah",
+                "gergofeher",
+                "viktorgal",
+                "zalanszabo",
+                "lucamolnar",
+                "laurahorvath",
+                "petravarga",
+                "aronjuhasz"
+            ],
+            "baratjeloles": [
+                "benedekmolnar"
+            ]
+        },
+        "eszterfeher": {
+            "teljes_nev": "Fehér Eszter",
+            "nem": "no",
+            "szuletesi_datum": "2006-06-15",
+            "lakhely": "Székesfehérvár",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [],
+            "baratjeloles": [
+                "alexandranemeth",
+                "adamracz"
+            ]
+        },
+        "dorasipos": {
+            "teljes_nev": "Sipos Dóra",
+            "nem": "no",
+            "szuletesi_datum": "2002-09-16",
+            "lakhely": "Székesfehérvár",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "laurahorvath",
+                "kristofnemeth",
+                "lilitorok",
+                "zalanszabo",
+                "adamracz",
+                "norbertkovacs",
+                "petravarga",
+                "markpapp"
+            ],
+            "baratjeloles": []
+        },
+        "lilitorok": {
+            "teljes_nev": "Török Lili",
+            "nem": "no",
+            "szuletesi_datum": "2003-07-11",
+            "lakhely": "Dunaújváros",
+            "iskola": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+            "baratok": [
+                "davidsimon",
+                "martinvarga",
+                "benceolah",
+                "dorasipos",
+                "gretaszabo",
+                "boglarkafekete"
+            ],
+            "baratjeloles": [
+                "lucamolnar"
+            ]
+        },
+        "lucamolnar": {
+            "teljes_nev": "Molnár Luca",
+            "nem": "no",
+            "szuletesi_datum": "2007-10-18",
+            "lakhely": "Győr",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "annakiss",
+                "zitaracz",
+                "boglarkafekete",
+                "viviensimon",
+                "davidsimon",
+                "zsofialakatos"
+            ],
+            "baratjeloles": []
+        },
+        "rekatakacs": {
+            "teljes_nev": "Takács Réka",
+            "nem": "no",
+            "szuletesi_datum": "2000-09-13",
+            "lakhely": "Győr",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "juliabalogh",
+                "gretaszabo",
+                "floraolah"
+            ],
+            "baratjeloles": [
+                "viktorgal"
+            ]
+        },
+        "noraszilagyi": {
+            "teljes_nev": "Szilágyi Nóra",
+            "nem": "no",
+            "szuletesi_datum": "2007-07-30",
+            "lakhely": "Gödöllő",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "adelgal",
+                "zitaracz",
+                "rolandbognar",
+                "matekiss"
+            ],
+            "baratjeloles": [
+                "gergofeher",
+                "lucamolnar"
+            ]
+        },
+        "hannajuhasz": {
+            "teljes_nev": "Juhász Hanna",
+            "nem": "no",
+            "szuletesi_datum": "2005-06-06",
+            "lakhely": "Debrecen",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "alexandranemeth",
+                "zoltanlakatos",
+                "viragfarkas",
+                "fannikovacs",
+                "gaborfarkas"
+            ],
+            "baratjeloles": []
+        },
+        "zsofialakatos": {
+            "teljes_nev": "Lakatos Zsófia",
+            "nem": "no",
+            "szuletesi_datum": "2007-09-06",
+            "lakhely": "Pécs",
+            "iskola": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+            "baratok": [
+                "zitaracz",
+                "aronjuhasz",
+                "fannikovacs",
+                "viragfarkas",
+                "juliabalogh",
+                "somabalogh",
+                "lucamolnar"
+            ],
+            "baratjeloles": [
+                "andrasmeszaros"
+            ]
+        },
+        "petravarga": {
+            "teljes_nev": "Varga Petra",
+            "nem": "no",
+            "szuletesi_datum": "2006-04-19",
+            "lakhely": "Dunaújváros",
+            "iskola": "Széchenyi István Egyetem",
+            "baratok": [
+                "kristofnemeth",
+                "markpapp",
+                "boglarkafekete",
+                "kinganagy",
+                "annakiss",
+                "dorasipos"
+            ],
+            "baratjeloles": [
+                "gretaszabo",
+                "hannajuhasz"
+            ]
+        },
+        "fannikovacs": {
+            "teljes_nev": "Kovács Fanni",
+            "nem": "no",
+            "szuletesi_datum": "2000-06-27",
+            "lakhely": "Szeged",
+            "iskola": "Óbudai Egyetem",
+            "baratok": [
+                "somabalogh",
+                "katameszaros",
+                "hannajuhasz",
+                "zsofialakatos"
+            ],
+            "baratjeloles": []
+        },
+        "boglarkafekete": {
+            "teljes_nev": "Fekete Boglárka",
+            "nem": "no",
+            "szuletesi_datum": "2007-11-02",
+            "lakhely": "Pécs",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "zalanszabo",
+                "aronjuhasz",
+                "danielfekete",
+                "gretaszabo",
+                "lucamolnar",
+                "petertakacs",
+                "petravarga",
+                "lilitorok",
+                "viktorgal"
+            ],
+            "baratjeloles": []
+        },
+        "juliabalogh": {
+            "teljes_nev": "Balogh Júlia",
+            "nem": "no",
+            "szuletesi_datum": "2007-03-22",
+            "lakhely": "Dunaújváros",
+            "iskola": "Eötvös Loránd Tudományegyetem",
+            "baratok": [
+                "rekatakacs",
+                "zsofialakatos"
+            ],
+            "baratjeloles": []
+        },
+        "sarapapp": {
+            "teljes_nev": "Papp Sára",
+            "nem": "no",
+            "szuletesi_datum": "2002-09-09",
+            "lakhely": "Siófok",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "laurahorvath",
+                "gaborfarkas",
+                "zoltanlakatos",
+                "benedekmolnar",
+                "benceolah",
+                "katameszaros",
+                "leventehorvath"
+            ],
+            "baratjeloles": [
+                "annakiss"
+            ]
+        },
+        "laurahorvath": {
+            "teljes_nev": "Horváth Laura",
+            "nem": "no",
+            "szuletesi_datum": "2001-08-08",
+            "lakhely": "Siófok",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "sarapapp",
+                "rolandbognar",
+                "dorasipos",
+                "emesebognar",
+                "markpapp",
+                "adelgal",
+                "annakiss",
+                "kinganagy"
+            ],
+            "baratjeloles": [
+                "zoltanlakatos",
+                "katameszaros",
+                "aronjuhasz"
+            ]
+        },
+        "katameszaros": {
+            "teljes_nev": "Mészáros Kata",
+            "nem": "no",
+            "szuletesi_datum": "2005-02-19",
+            "lakhely": "Veszprém",
+            "iskola": "Debreceni Egyetem",
+            "baratok": [
+                "benceolah",
+                "emesebognar",
+                "sarapapp",
+                "gretaszabo",
+                "fannikovacs",
+                "markpapp",
+                "adamracz",
+                "martinvarga",
+                "gergofeher",
+                "gaborfarkas",
+                "botondtorok"
+            ],
+            "baratjeloles": [
+                "viragfarkas",
+                "rekatakacs"
+            ]
+        },
+        "emesebognar": {
+            "teljes_nev": "Bognár Emese",
+            "nem": "no",
+            "szuletesi_datum": "2007-07-27",
+            "lakhely": "Győr",
+            "iskola": "Szegedi Tudományegyetem",
+            "baratok": [
+                "kinganagy",
+                "katameszaros",
+                "adelgal",
+                "laurahorvath",
+                "botondtorok",
+                "petertakacs",
+                "aronjuhasz"
+            ],
+            "baratjeloles": [
+                "adamracz"
+            ],
+            "jelszo_so": "b3778de0ac7ae07e6bbd9ef386d26d7b",
+            "jelszo_hash": "253a619f6e230daf3097581968c2743e3a5770fffd3d08ed6df41d239067ef284fe14e0ab749aa3408fd476980498c4aa39508d14fc4dcb332526b240a7ad16a"
+        },
+        "viragfarkas": {
+            "teljes_nev": "Farkas Virág",
+            "nem": "no",
+            "szuletesi_datum": "2007-09-07",
+            "lakhely": "Székesfehérvár",
+            "iskola": "Pannon Egyetem",
+            "baratok": [
+                "zitaracz",
+                "somabalogh",
+                "hannajuhasz",
+                "aronjuhasz",
+                "gergofeher",
+                "viviensimon",
+                "martinvarga",
+                "zsofialakatos",
+                "norbertkovacs",
+                "zoltanlakatos"
+            ],
+            "baratjeloles": [
+                "fannikovacs"
+            ]
+        },
+        "zitaracz": {
+            "teljes_nev": "Rácz Zita",
+            "nem": "no",
+            "szuletesi_datum": "2005-03-23",
+            "lakhely": "Győr",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "viragfarkas",
+                "noraszilagyi",
+                "zsofialakatos",
+                "lucamolnar",
+                "norbertkovacs"
+            ],
+            "baratjeloles": [
+                "viviensimon"
+            ]
+        },
+        "gretaszabo": {
+            "teljes_nev": "Szabó Gréta",
+            "nem": "no",
+            "szuletesi_datum": "2000-05-19",
+            "lakhely": "Szeged",
+            "iskola": "Debreceni Egyetem",
+            "baratok": [
+                "somabalogh",
+                "andrasmeszaros",
+                "boglarkafekete",
+                "katameszaros",
+                "gaborfarkas",
+                "lilitorok",
+                "davidsimon",
+                "rekatakacs",
+                "botondtorok"
+            ],
+            "baratjeloles": []
+        },
+        "kinganagy": {
+            "teljes_nev": "Nagy Kinga",
+            "nem": "no",
+            "szuletesi_datum": "2000-10-06",
+            "lakhely": "Szeged",
+            "iskola": "Pécsi Tudományegyetem",
+            "baratok": [
+                "benceolah",
+                "emesebognar",
+                "adelgal",
+                "markpapp",
+                "martinvarga",
+                "andrasmeszaros",
+                "petravarga",
+                "laurahorvath"
+            ],
+            "baratjeloles": [
+                "annakiss"
+            ]
+        },
+        "viviensimon": {
+            "teljes_nev": "Simon Vivien",
+            "nem": "no",
+            "szuletesi_datum": "2006-04-05",
+            "lakhely": "Veszprém",
+            "iskola": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+            "baratok": [
+                "viragfarkas",
+                "lucamolnar",
+                "petertakacs",
+                "aronjuhasz",
+                "benedekmolnar",
+                "norbertkovacs"
+            ],
+            "baratjeloles": [
+                "gergofeher"
+            ]
+        },
+        "alexandranemeth": {
+            "teljes_nev": "Németh Alexandra",
+            "nem": "no",
+            "szuletesi_datum": "2004-01-18",
+            "lakhely": "Szeged",
+            "iskola": "Budapesti Gazdaságtudományi Egyetem",
+            "baratok": [
+                "hannajuhasz",
+                "viktorgal",
+                "zalanszabo"
+            ],
+            "baratjeloles": [
+                "noraszilagyi"
+            ]
+        },
+        "adelgal": {
+            "teljes_nev": "Gál Adél",
+            "nem": "no",
+            "szuletesi_datum": "2007-09-05",
+            "lakhely": "Debrecen",
+            "iskola": "Debreceni Egyetem",
+            "baratok": [
+                "noraszilagyi",
+                "emesebognar",
+                "kinganagy",
+                "petertakacs",
+                "aronjuhasz",
+                "laurahorvath",
+                "martinvarga",
+                "adamracz"
+            ],
+            "baratjeloles": [
+                "annakiss"
+            ]
+        },
+        "floraolah": {
+            "teljes_nev": "Oláh Flóra",
+            "nem": "no",
+            "szuletesi_datum": "2002-07-28",
+            "lakhely": "Szeged",
+            "iskola": "Szegedi Tudományegyetem",
+            "baratok": [
+                "annakiss",
+                "kristofnemeth",
+                "leventehorvath",
+                "andrasmeszaros",
+                "benedekmolnar",
+                "rekatakacs"
+            ],
+            "baratjeloles": []
+        },
+        "ajoistenit": {
+            "teljes_nev": "Farkas Gizella",
+            "nem": "no",
+            "szuletesi_datum": "1967-09-25",
+            "lakhely": "",
+            "iskola": "",
+            "baratok": [],
+            "baratjeloles": [
+                "adamracz"
+            ],
+            "jelszo_so": "269814bcb95894f8fd9b10e52118ed0e",
+            "jelszo_hash": "e96c30904854018559074b6c7cfd317ef3b0e02733dda914ef3cde46e9feeb2ffd7ab23f8c4267758b398df50d951e2a8d2f5a305464f11b311ab250ca2ed847"
+        },
+        "jelszo": {
+            "teljes_nev": "Jelszo Teszt",
+            "nem": "ferfi",
+            "szuletesi_datum": "2006-06-14",
+            "lakhely": "Seregélyes",
+            "iskola": "BME",
+            "baratok": [],
+            "baratjeloles": [],
+            "jelszo_so": "fd9343cdc454295328ac32f968937e9c",
+            "jelszo_hash": "a1f72ca333f17a174c44280730126e53186a38a845fee99f0b1c360fa989849f7eed20261a859e757ebda09e9e911065392968f9ed707352b9b87b275b18ac31"
+        }
+    },
+    "message": [
+        {
+            "kitol": "petertakacs",
+            "kinek": "viviensimon",
+            "szoveg": "Szia! Megvan már a holnapi beadandó?"
+        },
+        {
+            "kitol": "viviensimon",
+            "kinek": "petertakacs",
+            "szoveg": "Majdnem, még a dokumentációt kell befejeznem"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "viviensimon",
+            "szoveg": "Átküldöd majd, ha kész?"
+        },
+        {
+            "kitol": "viviensimon",
+            "kinek": "petertakacs",
+            "szoveg": "Persze, este elküldöm"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "adelgal",
+            "szoveg": "Van kedved hétvégén moziba menni?"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "petertakacs",
+            "szoveg": "Igen, mit nézzünk?"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "adelgal",
+            "szoveg": "Nézzük meg, milyen vígjátékok mennek"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "petertakacs",
+            "szoveg": "Rendben, majd egyeztetünk"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "lilitorok",
+            "szoveg": "Szia, értetted a mai kalkulus előadást?"
+        },
+        {
+            "kitol": "lilitorok",
+            "kinek": "davidsimon",
+            "szoveg": "Nagyjából, a határértékes rész még kérdéses"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "lilitorok",
+            "szoveg": "Holnap átvehetjük együtt"
+        },
+        {
+            "kitol": "lilitorok",
+            "kinek": "davidsimon",
+            "szoveg": "Szuper, köszi!"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "somabalogh",
+            "szoveg": "Mikor érsz rá egy közös tanulásra?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "benedekmolnar",
+            "szoveg": "Csütörtök délután jó lenne"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "somabalogh",
+            "szoveg": "Legyen a könyvtárban háromkor?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "benedekmolnar",
+            "szoveg": "Nekem megfelel"
+        },
+        {
+            "kitol": "noraszilagyi",
+            "kinek": "zitaracz",
+            "szoveg": "Láttad az új kurzusbeosztást?"
+        },
+        {
+            "kitol": "zitaracz",
+            "kinek": "noraszilagyi",
+            "szoveg": "Igen, szerencsére nem ütköznek az óráim"
+        },
+        {
+            "kitol": "noraszilagyi",
+            "kinek": "zitaracz",
+            "szoveg": "Nekem is egész jól alakult"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "markpapp",
+            "szoveg": "Milyen volt a hétvégi kirándulás?"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "kinganagy",
+            "szoveg": "Nagyon jó, végre szép idő volt"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "markpapp",
+            "szoveg": "Majd mutass képeket!"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "kinganagy",
+            "szoveg": "Mindenképp"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "gaborfarkas",
+            "szoveg": "Szia! Tudsz ajánlani egy jó Python-kurzust?"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "sarapapp",
+            "szoveg": "A hivatalos dokumentáció mellé a gyakorlófeladatok sokat segítenek"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "gaborfarkas",
+            "szoveg": "Köszi, megnézem"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "emesebognar",
+            "szoveg": "Jössz holnap társasozni?"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "katameszaros",
+            "szoveg": "Igen, hányan leszünk?"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "emesebognar",
+            "szoveg": "Eddig hatan"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "katameszaros",
+            "szoveg": "Akkor viszek még egy játékot"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "zitaracz",
+            "szoveg": "Megérkezett az új monitorod?"
+        },
+        {
+            "kitol": "zitaracz",
+            "kinek": "viragfarkas",
+            "szoveg": "Igen, ma próbáltam ki először"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "zitaracz",
+            "szoveg": "És bevált?"
+        },
+        {
+            "kitol": "zitaracz",
+            "kinek": "viragfarkas",
+            "szoveg": "Teljesen, programozáshoz nagyon kényelmes"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "viviensimon",
+            "szoveg": "Szia, van jegyzeted a tegnapi óráról?"
+        },
+        {
+            "kitol": "viviensimon",
+            "kinek": "benedekmolnar",
+            "szoveg": "Igen, este feltöltöm a közös mappába"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "viviensimon",
+            "szoveg": "Nagyon köszönöm!"
+        },
+        {
+            "kitol": "fannikovacs",
+            "kinek": "katameszaros",
+            "szoveg": "Eljössz szombaton a városba?"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "fannikovacs",
+            "szoveg": "Délelőtt ráérek"
+        },
+        {
+            "kitol": "fannikovacs",
+            "kinek": "katameszaros",
+            "szoveg": "Akkor találkozzunk a főtéren"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "fannikovacs",
+            "szoveg": "Jó ötlet!"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "petravarga",
+            "szoveg": "Hogy sikerült a prezentációd?"
+        },
+        {
+            "kitol": "petravarga",
+            "kinek": "kinganagy",
+            "szoveg": "Szerintem egész jól, jó visszajelzéseket kaptam"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "petravarga",
+            "szoveg": "Gratulálok!"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "gaborfarkas",
+            "szoveg": "Milyen zenét hallgatsz mostanában?"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "benedekmolnar",
+            "szoveg": "Leginkább elektronikus zenét"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "gaborfarkas",
+            "szoveg": "Küldesz majd pár ajánlást?"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "benedekmolnar",
+            "szoveg": "Persze!"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "martinvarga",
+            "szoveg": "Kipróbáltad már az új alkalmazást?"
+        },
+        {
+            "kitol": "martinvarga",
+            "kinek": "adelgal",
+            "szoveg": "Igen, a keresőfunkció nagyon hasznos"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "martinvarga",
+            "szoveg": "Én is pont azt tesztelem"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "gretaszabo",
+            "szoveg": "Van még hely a projektcsapatotokban?"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "katameszaros",
+            "szoveg": "Igen, egy ember még jól jönne"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "gretaszabo",
+            "szoveg": "Akkor szívesen csatlakoznék"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "katameszaros",
+            "szoveg": "Beszéljünk róla holnap"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "dorasipos",
+            "szoveg": "Szia! Megoldottad az adatbázisos feladatot?"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "norbertkovacs",
+            "szoveg": "Igen, a JOIN feltételnél volt egy hibám"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "dorasipos",
+            "szoveg": "Nálam is ott akadt el a lekérdezés"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "norbertkovacs",
+            "szoveg": "Szívesen segítek átnézni"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "gretaszabo",
+            "szoveg": "Mikor indul a következő vonat?"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "somabalogh",
+            "szoveg": "A menetrendet még nem néztem meg"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "gretaszabo",
+            "szoveg": "Akkor ellenőrizzük indulás előtt"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "hannajuhasz",
+            "szoveg": "Van kedved online sakkozni?"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "viragfarkas",
+            "szoveg": "Egy parti belefér"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "hannajuhasz",
+            "szoveg": "Küldöm a meghívót"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "viragfarkas",
+            "szoveg": "Jöhet!"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "kinganagy",
+            "szoveg": "Kész a közös projekt első verziója"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "adelgal",
+            "szoveg": "Remek! Kipróbálom a felületet"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "kinganagy",
+            "szoveg": "Írd meg, ha találsz hibát"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "adelgal",
+            "szoveg": "Rendben"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "gergofeher",
+            "szoveg": "Milyen könyvet olvasol most?"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "markpapp",
+            "szoveg": "Egy sci-fi regényt, elég izgalmas"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "gergofeher",
+            "szoveg": "Majd kölcsönkérném, ha befejezted"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "markpapp",
+            "szoveg": "Persze"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "dorasipos",
+            "szoveg": "Szia! Megvan már a holnapi beadandó?"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "markpapp",
+            "szoveg": "Majdnem, még a dokumentációt kell befejeznem"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "dorasipos",
+            "szoveg": "Átküldöd majd, ha kész?"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "markpapp",
+            "szoveg": "Persze, este elküldöm"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "kristofnemeth",
+            "szoveg": "Van kedved hétvégén moziba menni?"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "somabalogh",
+            "szoveg": "Igen, mit nézzünk?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "kristofnemeth",
+            "szoveg": "Nézzük meg, milyen vígjátékok mennek"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "somabalogh",
+            "szoveg": "Rendben, majd egyeztetünk"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "leventehorvath",
+            "szoveg": "Szia, értetted a mai kalkulus előadást?"
+        },
+        {
+            "kitol": "leventehorvath",
+            "kinek": "botondtorok",
+            "szoveg": "Nagyjából, a határértékes rész még kérdéses"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "leventehorvath",
+            "szoveg": "Holnap átvehetjük együtt"
+        },
+        {
+            "kitol": "leventehorvath",
+            "kinek": "botondtorok",
+            "szoveg": "Szuper, köszi!"
+        },
+        {
+            "kitol": "matekiss",
+            "kinek": "zoltanlakatos",
+            "szoveg": "Mikor érsz rá egy közös tanulásra?"
+        },
+        {
+            "kitol": "zoltanlakatos",
+            "kinek": "matekiss",
+            "szoveg": "Csütörtök délután jó lenne"
+        },
+        {
+            "kitol": "matekiss",
+            "kinek": "zoltanlakatos",
+            "szoveg": "Legyen a könyvtárban háromkor?"
+        },
+        {
+            "kitol": "zoltanlakatos",
+            "kinek": "matekiss",
+            "szoveg": "Nekem megfelel"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "milanszilagyi",
+            "szoveg": "Láttad az új kurzusbeosztást?"
+        },
+        {
+            "kitol": "milanszilagyi",
+            "kinek": "viktorgal",
+            "szoveg": "Igen, szerencsére nem ütköznek az óráim"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "milanszilagyi",
+            "szoveg": "Nekem is egész jól alakult"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "viragfarkas",
+            "szoveg": "Milyen volt a hétvégi kirándulás?"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "somabalogh",
+            "szoveg": "Nagyon jó, végre szép idő volt"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "viragfarkas",
+            "szoveg": "Majd mutass képeket!"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "somabalogh",
+            "szoveg": "Mindenképp"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "gretaszabo",
+            "szoveg": "Szia! Tudsz ajánlani egy jó Python-kurzust?"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "botondtorok",
+            "szoveg": "A hivatalos dokumentáció mellé a gyakorlófeladatok sokat segítenek"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "gretaszabo",
+            "szoveg": "Köszi, megnézem"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "laurahorvath",
+            "szoveg": "Jössz holnap társasozni?"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "markpapp",
+            "szoveg": "Igen, hányan leszünk?"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "laurahorvath",
+            "szoveg": "Eddig hatan"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "markpapp",
+            "szoveg": "Akkor viszek még egy játékot"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "boglarkafekete",
+            "szoveg": "Megérkezett az új monitorod?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "gretaszabo",
+            "szoveg": "Igen, ma próbáltam ki először"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "boglarkafekete",
+            "szoveg": "És bevált?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "gretaszabo",
+            "szoveg": "Teljesen, programozáshoz nagyon kényelmes"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Szia, van jegyzeted a tegnapi óráról?"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "kristofnemeth",
+            "szoveg": "Igen, este feltöltöm a közös mappába"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Nagyon köszönöm!"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "hannajuhasz",
+            "szoveg": "Eljössz szombaton a városba?"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "gaborfarkas",
+            "szoveg": "Délelőtt ráérek"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "hannajuhasz",
+            "szoveg": "Akkor találkozzunk a főtéren"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "gaborfarkas",
+            "szoveg": "Jó ötlet!"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "annakiss",
+            "szoveg": "Hogy sikerült a prezentációd?"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "laurahorvath",
+            "szoveg": "Szerintem egész jól, jó visszajelzéseket kaptam"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "annakiss",
+            "szoveg": "Gratulálok!"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "alexandranemeth",
+            "szoveg": "Milyen zenét hallgatsz mostanában?"
+        },
+        {
+            "kitol": "alexandranemeth",
+            "kinek": "hannajuhasz",
+            "szoveg": "Leginkább elektronikus zenét"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "alexandranemeth",
+            "szoveg": "Küldesz majd pár ajánlást?"
+        },
+        {
+            "kitol": "alexandranemeth",
+            "kinek": "hannajuhasz",
+            "szoveg": "Persze!"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "katameszaros",
+            "szoveg": "Kipróbáltad már az új alkalmazást?"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "gaborfarkas",
+            "szoveg": "Igen, a keresőfunkció nagyon hasznos"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "katameszaros",
+            "szoveg": "Én is pont azt tesztelem"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "petravarga",
+            "szoveg": "Van még hely a projektcsapatotokban?"
+        },
+        {
+            "kitol": "petravarga",
+            "kinek": "dorasipos",
+            "szoveg": "Igen, egy ember még jól jönne"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "petravarga",
+            "szoveg": "Akkor szívesen csatlakoznék"
+        },
+        {
+            "kitol": "petravarga",
+            "kinek": "dorasipos",
+            "szoveg": "Beszéljünk róla holnap"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "petravarga",
+            "szoveg": "Szia! Megoldottad az adatbázisos feladatot?"
+        },
+        {
+            "kitol": "petravarga",
+            "kinek": "kristofnemeth",
+            "szoveg": "Igen, a JOIN feltételnél volt egy hibám"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "petravarga",
+            "szoveg": "Nálam is ott akadt el a lekérdezés"
+        },
+        {
+            "kitol": "petravarga",
+            "kinek": "kristofnemeth",
+            "szoveg": "Szívesen segítek átnézni"
+        },
+        {
+            "kitol": "benceolah",
+            "kinek": "sarapapp",
+            "szoveg": "Mikor indul a következő vonat?"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "benceolah",
+            "szoveg": "A menetrendet még nem néztem meg"
+        },
+        {
+            "kitol": "benceolah",
+            "kinek": "sarapapp",
+            "szoveg": "Akkor ellenőrizzük indulás előtt"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "adelgal",
+            "szoveg": "Van kedved online sakkozni?"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "emesebognar",
+            "szoveg": "Egy parti belefér"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "adelgal",
+            "szoveg": "Küldöm a meghívót"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "emesebognar",
+            "szoveg": "Jöhet!"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "emesebognar",
+            "szoveg": "Kész a közös projekt első verziója"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "botondtorok",
+            "szoveg": "Remek! Kipróbálom a felületet"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "emesebognar",
+            "szoveg": "Írd meg, ha találsz hibát"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "botondtorok",
+            "szoveg": "Rendben"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "rekatakacs",
+            "szoveg": "Milyen könyvet olvasol most?"
+        },
+        {
+            "kitol": "rekatakacs",
+            "kinek": "gretaszabo",
+            "szoveg": "Egy sci-fi regényt, elég izgalmas"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "rekatakacs",
+            "szoveg": "Majd kölcsönkérném, ha befejezted"
+        },
+        {
+            "kitol": "rekatakacs",
+            "kinek": "gretaszabo",
+            "szoveg": "Persze"
+        },
+        {
+            "kitol": "zoltanlakatos",
+            "kinek": "hannajuhasz",
+            "szoveg": "Szia! Megvan már a holnapi beadandó?"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "zoltanlakatos",
+            "szoveg": "Majdnem, még a dokumentációt kell befejeznem"
+        },
+        {
+            "kitol": "zoltanlakatos",
+            "kinek": "hannajuhasz",
+            "szoveg": "Átküldöd majd, ha kész?"
+        },
+        {
+            "kitol": "hannajuhasz",
+            "kinek": "zoltanlakatos",
+            "szoveg": "Persze, este elküldöm"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "gergofeher",
+            "szoveg": "Van kedved hétvégén moziba menni?"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "katameszaros",
+            "szoveg": "Igen, mit nézzünk?"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "gergofeher",
+            "szoveg": "Nézzük meg, milyen vígjátékok mennek"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "katameszaros",
+            "szoveg": "Rendben, majd egyeztetünk"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "milanszilagyi",
+            "szoveg": "Szia, értetted a mai kalkulus előadást?"
+        },
+        {
+            "kitol": "milanszilagyi",
+            "kinek": "davidsimon",
+            "szoveg": "Nagyjából, a határértékes rész még kérdéses"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "milanszilagyi",
+            "szoveg": "Holnap átvehetjük együtt"
+        },
+        {
+            "kitol": "milanszilagyi",
+            "kinek": "davidsimon",
+            "szoveg": "Szuper, köszi!"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "laurahorvath",
+            "szoveg": "Mikor érsz rá egy közös tanulásra?"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "adelgal",
+            "szoveg": "Csütörtök délután jó lenne"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "laurahorvath",
+            "szoveg": "Legyen a könyvtárban háromkor?"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "adelgal",
+            "szoveg": "Nekem megfelel"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "benedekmolnar",
+            "szoveg": "Láttad az új kurzusbeosztást?"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "zalanszabo",
+            "szoveg": "Igen, szerencsére nem ütköznek az óráim"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "benedekmolnar",
+            "szoveg": "Nekem is egész jól alakult"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "alexandranemeth",
+            "szoveg": "Milyen volt a hétvégi kirándulás?"
+        },
+        {
+            "kitol": "alexandranemeth",
+            "kinek": "zalanszabo",
+            "szoveg": "Nagyon jó, végre szép idő volt"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "alexandranemeth",
+            "szoveg": "Majd mutass képeket!"
+        },
+        {
+            "kitol": "alexandranemeth",
+            "kinek": "zalanszabo",
+            "szoveg": "Mindenképp"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "botondtorok",
+            "szoveg": "Szia! Tudsz ajánlani egy jó Python-kurzust?"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "katameszaros",
+            "szoveg": "A hivatalos dokumentáció mellé a gyakorlófeladatok sokat segítenek"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "botondtorok",
+            "szoveg": "Köszi, megnézem"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "danielfekete",
+            "szoveg": "Jössz holnap társasozni?"
+        },
+        {
+            "kitol": "danielfekete",
+            "kinek": "somabalogh",
+            "szoveg": "Igen, hányan leszünk?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "danielfekete",
+            "szoveg": "Eddig hatan"
+        },
+        {
+            "kitol": "danielfekete",
+            "kinek": "somabalogh",
+            "szoveg": "Akkor viszek még egy játékot"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "boglarkafekete",
+            "szoveg": "Megérkezett az új monitorod?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "petertakacs",
+            "szoveg": "Igen, ma próbáltam ki először"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "boglarkafekete",
+            "szoveg": "És bevált?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "petertakacs",
+            "szoveg": "Teljesen, programozáshoz nagyon kényelmes"
+        },
+        {
+            "kitol": "floraolah",
+            "kinek": "rekatakacs",
+            "szoveg": "Szia, van jegyzeted a tegnapi óráról?"
+        },
+        {
+            "kitol": "rekatakacs",
+            "kinek": "floraolah",
+            "szoveg": "Igen, este feltöltöm a közös mappába"
+        },
+        {
+            "kitol": "floraolah",
+            "kinek": "rekatakacs",
+            "szoveg": "Nagyon köszönöm!"
+        },
+        {
+            "kitol": "alexandranemeth",
+            "kinek": "viktorgal",
+            "szoveg": "Eljössz szombaton a városba?"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "alexandranemeth",
+            "szoveg": "Délelőtt ráérek"
+        },
+        {
+            "kitol": "alexandranemeth",
+            "kinek": "viktorgal",
+            "szoveg": "Akkor találkozzunk a főtéren"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "alexandranemeth",
+            "szoveg": "Jó ötlet!"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "zsofialakatos",
+            "szoveg": "Hogy sikerült a prezentációd?"
+        },
+        {
+            "kitol": "zsofialakatos",
+            "kinek": "viragfarkas",
+            "szoveg": "Szerintem egész jól, jó visszajelzéseket kaptam"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "zsofialakatos",
+            "szoveg": "Gratulálok!"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "laurahorvath",
+            "szoveg": "Milyen zenét hallgatsz mostanában?"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "sarapapp",
+            "szoveg": "Leginkább elektronikus zenét"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "laurahorvath",
+            "szoveg": "Küldesz majd pár ajánlást?"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "sarapapp",
+            "szoveg": "Persze!"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "norbertkovacs",
+            "szoveg": "Kipróbáltad már az új alkalmazást?"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "viragfarkas",
+            "szoveg": "Igen, a keresőfunkció nagyon hasznos"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "norbertkovacs",
+            "szoveg": "Én is pont azt tesztelem"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "aronjuhasz",
+            "szoveg": "Van még hely a projektcsapatotokban?"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Igen, egy ember még jól jönne"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "aronjuhasz",
+            "szoveg": "Akkor szívesen csatlakoznék"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Beszéljünk róla holnap"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "boglarkafekete",
+            "szoveg": "Szia! Megoldottad az adatbázisos feladatot?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "viktorgal",
+            "szoveg": "Igen, a JOIN feltételnél volt egy hibám"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "boglarkafekete",
+            "szoveg": "Nálam is ott akadt el a lekérdezés"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "viktorgal",
+            "szoveg": "Szívesen segítek átnézni"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "dorasipos",
+            "szoveg": "Mikor indul a következő vonat?"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "laurahorvath",
+            "szoveg": "A menetrendet még nem néztem meg"
+        },
+        {
+            "kitol": "laurahorvath",
+            "kinek": "dorasipos",
+            "szoveg": "Akkor ellenőrizzük indulás előtt"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "lilitorok",
+            "szoveg": "Van kedved online sakkozni?"
+        },
+        {
+            "kitol": "lilitorok",
+            "kinek": "dorasipos",
+            "szoveg": "Egy parti belefér"
+        },
+        {
+            "kitol": "dorasipos",
+            "kinek": "lilitorok",
+            "szoveg": "Küldöm a meghívót"
+        },
+        {
+            "kitol": "lilitorok",
+            "kinek": "dorasipos",
+            "szoveg": "Jöhet!"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "gretaszabo",
+            "szoveg": "Kész a közös projekt első verziója"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "gaborfarkas",
+            "szoveg": "Remek! Kipróbálom a felületet"
+        },
+        {
+            "kitol": "gaborfarkas",
+            "kinek": "gretaszabo",
+            "szoveg": "Írd meg, ha találsz hibát"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "gaborfarkas",
+            "szoveg": "Rendben"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "adamracz",
+            "szoveg": "Milyen könyvet olvasol most?"
+        },
+        {
+            "kitol": "adamracz",
+            "kinek": "katameszaros",
+            "szoveg": "Egy sci-fi regényt, elég izgalmas"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "adamracz",
+            "szoveg": "Majd kölcsönkérném, ha befejezted"
+        },
+        {
+            "kitol": "adamracz",
+            "kinek": "katameszaros",
+            "szoveg": "Persze"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "boglarkafekete",
+            "szoveg": "Szia! Megvan már a holnapi beadandó?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "aronjuhasz",
+            "szoveg": "Majdnem, még a dokumentációt kell befejeznem"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "boglarkafekete",
+            "szoveg": "Átküldöd majd, ha kész?"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "aronjuhasz",
+            "szoveg": "Persze, este elküldöm"
+        },
+        {
+            "kitol": "martinvarga",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Van kedved hétvégén moziba menni?"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "martinvarga",
+            "szoveg": "Igen, mit nézzünk?"
+        },
+        {
+            "kitol": "martinvarga",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Nézzük meg, milyen vígjátékok mennek"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "martinvarga",
+            "szoveg": "Rendben, majd egyeztetünk"
+        },
+        {
+            "kitol": "lilitorok",
+            "kinek": "benceolah",
+            "szoveg": "Szia, értetted a mai kalkulus előadást?"
+        },
+        {
+            "kitol": "benceolah",
+            "kinek": "lilitorok",
+            "szoveg": "Nagyjából, a határértékes rész még kérdéses"
+        },
+        {
+            "kitol": "lilitorok",
+            "kinek": "benceolah",
+            "szoveg": "Holnap átvehetjük együtt"
+        },
+        {
+            "kitol": "benceolah",
+            "kinek": "lilitorok",
+            "szoveg": "Szuper, köszi!"
+        },
+        {
+            "kitol": "lucamolnar",
+            "kinek": "annakiss",
+            "szoveg": "Mikor érsz rá egy közös tanulásra?"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "lucamolnar",
+            "szoveg": "Csütörtök délután jó lenne"
+        },
+        {
+            "kitol": "lucamolnar",
+            "kinek": "annakiss",
+            "szoveg": "Legyen a könyvtárban háromkor?"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "lucamolnar",
+            "szoveg": "Nekem megfelel"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "gretaszabo",
+            "szoveg": "Láttad az új kurzusbeosztást?"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Igen, szerencsére nem ütköznek az óráim"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "gretaszabo",
+            "szoveg": "Nekem is egész jól alakult"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "martinvarga",
+            "szoveg": "Milyen volt a hétvégi kirándulás?"
+        },
+        {
+            "kitol": "martinvarga",
+            "kinek": "gergofeher",
+            "szoveg": "Nagyon jó, végre szép idő volt"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "martinvarga",
+            "szoveg": "Majd mutass képeket!"
+        },
+        {
+            "kitol": "martinvarga",
+            "kinek": "gergofeher",
+            "szoveg": "Mindenképp"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "aronjuhasz",
+            "szoveg": "Szia! Tudsz ajánlani egy jó Python-kurzust?"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "annakiss",
+            "szoveg": "A hivatalos dokumentáció mellé a gyakorlófeladatok sokat segítenek"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "aronjuhasz",
+            "szoveg": "Köszi, megnézem"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "somabalogh",
+            "szoveg": "Jössz holnap társasozni?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "botondtorok",
+            "szoveg": "Igen, hányan leszünk?"
+        },
+        {
+            "kitol": "botondtorok",
+            "kinek": "somabalogh",
+            "szoveg": "Eddig hatan"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "botondtorok",
+            "szoveg": "Akkor viszek még egy játékot"
+        },
+        {
+            "kitol": "zsofialakatos",
+            "kinek": "somabalogh",
+            "szoveg": "Megérkezett az új monitorod?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "zsofialakatos",
+            "szoveg": "Igen, ma próbáltam ki először"
+        },
+        {
+            "kitol": "zsofialakatos",
+            "kinek": "somabalogh",
+            "szoveg": "És bevált?"
+        },
+        {
+            "kitol": "somabalogh",
+            "kinek": "zsofialakatos",
+            "szoveg": "Teljesen, programozáshoz nagyon kényelmes"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "benedekmolnar",
+            "szoveg": "Szia, van jegyzeted a tegnapi óráról?"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "petertakacs",
+            "szoveg": "Igen, este feltöltöm a közös mappába"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "benedekmolnar",
+            "szoveg": "Nagyon köszönöm!"
+        },
+        {
+            "kitol": "zoltanlakatos",
+            "kinek": "viragfarkas",
+            "szoveg": "Eljössz szombaton a városba?"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "zoltanlakatos",
+            "szoveg": "Délelőtt ráérek"
+        },
+        {
+            "kitol": "zoltanlakatos",
+            "kinek": "viragfarkas",
+            "szoveg": "Akkor találkozzunk a főtéren"
+        },
+        {
+            "kitol": "viragfarkas",
+            "kinek": "zoltanlakatos",
+            "szoveg": "Jó ötlet!"
+        },
+        {
+            "kitol": "juliabalogh",
+            "kinek": "rekatakacs",
+            "szoveg": "Hogy sikerült a prezentációd?"
+        },
+        {
+            "kitol": "rekatakacs",
+            "kinek": "juliabalogh",
+            "szoveg": "Szerintem egész jól, jó visszajelzéseket kaptam"
+        },
+        {
+            "kitol": "juliabalogh",
+            "kinek": "rekatakacs",
+            "szoveg": "Gratulálok!"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "zalanszabo",
+            "szoveg": "Milyen zenét hallgatsz mostanában?"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "boglarkafekete",
+            "szoveg": "Leginkább elektronikus zenét"
+        },
+        {
+            "kitol": "boglarkafekete",
+            "kinek": "zalanszabo",
+            "szoveg": "Küldesz majd pár ajánlást?"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "boglarkafekete",
+            "szoveg": "Persze!"
+        },
+        {
+            "kitol": "benceolah",
+            "kinek": "kinganagy",
+            "szoveg": "Kipróbáltad már az új alkalmazást?"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "benceolah",
+            "szoveg": "Igen, a keresőfunkció nagyon hasznos"
+        },
+        {
+            "kitol": "benceolah",
+            "kinek": "kinganagy",
+            "szoveg": "Én is pont azt tesztelem"
+        },
+        {
+            "kitol": "rolandbognar",
+            "kinek": "noraszilagyi",
+            "szoveg": "Van még hely a projektcsapatotokban?"
+        },
+        {
+            "kitol": "noraszilagyi",
+            "kinek": "rolandbognar",
+            "szoveg": "Igen, egy ember még jól jönne"
+        },
+        {
+            "kitol": "rolandbognar",
+            "kinek": "noraszilagyi",
+            "szoveg": "Akkor szívesen csatlakoznék"
+        },
+        {
+            "kitol": "noraszilagyi",
+            "kinek": "rolandbognar",
+            "szoveg": "Beszéljünk róla holnap"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "emesebognar",
+            "szoveg": "Szia! Megoldottad az adatbázisos feladatot?"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "kinganagy",
+            "szoveg": "Igen, a JOIN feltételnél volt egy hibám"
+        },
+        {
+            "kitol": "kinganagy",
+            "kinek": "emesebognar",
+            "szoveg": "Nálam is ott akadt el a lekérdezés"
+        },
+        {
+            "kitol": "emesebognar",
+            "kinek": "kinganagy",
+            "szoveg": "Szívesen segítek átnézni"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "kristofnemeth",
+            "szoveg": "Mikor indul a következő vonat?"
+        },
+        {
+            "kitol": "kristofnemeth",
+            "kinek": "benedekmolnar",
+            "szoveg": "A menetrendet még nem néztem meg"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "kristofnemeth",
+            "szoveg": "Akkor ellenőrizzük indulás előtt"
+        },
+        {
+            "kitol": "zsofialakatos",
+            "kinek": "fannikovacs",
+            "szoveg": "Van kedved online sakkozni?"
+        },
+        {
+            "kitol": "fannikovacs",
+            "kinek": "zsofialakatos",
+            "szoveg": "Egy parti belefér"
+        },
+        {
+            "kitol": "zsofialakatos",
+            "kinek": "fannikovacs",
+            "szoveg": "Küldöm a meghívót"
+        },
+        {
+            "kitol": "fannikovacs",
+            "kinek": "zsofialakatos",
+            "szoveg": "Jöhet!"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Kész a közös projekt első verziója"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "viktorgal",
+            "szoveg": "Remek! Kipróbálom a felületet"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "andrasmeszaros",
+            "szoveg": "Írd meg, ha találsz hibát"
+        },
+        {
+            "kitol": "andrasmeszaros",
+            "kinek": "viktorgal",
+            "szoveg": "Rendben"
+        },
+        {
+            "kitol": "noraszilagyi",
+            "kinek": "adelgal",
+            "szoveg": "Milyen könyvet olvasol most?"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "noraszilagyi",
+            "szoveg": "Egy sci-fi regényt, elég izgalmas"
+        },
+        {
+            "kitol": "noraszilagyi",
+            "kinek": "adelgal",
+            "szoveg": "Majd kölcsönkérném, ha befejezted"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "noraszilagyi",
+            "szoveg": "Persze"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "sarapapp",
+            "szoveg": "Szia! Megvan már a holnapi beadandó?"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "katameszaros",
+            "szoveg": "Majdnem, még a dokumentációt kell befejeznem"
+        },
+        {
+            "kitol": "katameszaros",
+            "kinek": "sarapapp",
+            "szoveg": "Átküldöd majd, ha kész?"
+        },
+        {
+            "kitol": "sarapapp",
+            "kinek": "katameszaros",
+            "szoveg": "Persze, este elküldöm"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "davidsimon",
+            "szoveg": "Van kedved hétvégén moziba menni?"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "norbertkovacs",
+            "szoveg": "Igen, mit nézzünk?"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "davidsimon",
+            "szoveg": "Nézzük meg, milyen vígjátékok mennek"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "norbertkovacs",
+            "szoveg": "Rendben, majd egyeztetünk"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "petertakacs",
+            "szoveg": "Szia, értetted a mai kalkulus előadást?"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "zalanszabo",
+            "szoveg": "Nagyjából, a határértékes rész még kérdéses"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "petertakacs",
+            "szoveg": "Holnap átvehetjük együtt"
+        },
+        {
+            "kitol": "petertakacs",
+            "kinek": "zalanszabo",
+            "szoveg": "Szuper, köszi!"
+        },
+        {
+            "kitol": "viviensimon",
+            "kinek": "norbertkovacs",
+            "szoveg": "Mikor érsz rá egy közös tanulásra?"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "viviensimon",
+            "szoveg": "Csütörtök délután jó lenne"
+        },
+        {
+            "kitol": "viviensimon",
+            "kinek": "norbertkovacs",
+            "szoveg": "Legyen a könyvtárban háromkor?"
+        },
+        {
+            "kitol": "norbertkovacs",
+            "kinek": "viviensimon",
+            "szoveg": "Nekem megfelel"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "davidsimon",
+            "szoveg": "Láttad az új kurzusbeosztást?"
+        },
+        {
+            "kitol": "davidsimon",
+            "kinek": "gretaszabo",
+            "szoveg": "Igen, szerencsére nem ütköznek az óráim"
+        },
+        {
+            "kitol": "gretaszabo",
+            "kinek": "davidsimon",
+            "szoveg": "Nekem is egész jól alakult"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "benedekmolnar",
+            "szoveg": "Milyen volt a hétvégi kirándulás?"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "gergofeher",
+            "szoveg": "Nagyon jó, végre szép idő volt"
+        },
+        {
+            "kitol": "gergofeher",
+            "kinek": "benedekmolnar",
+            "szoveg": "Majd mutass képeket!"
+        },
+        {
+            "kitol": "benedekmolnar",
+            "kinek": "gergofeher",
+            "szoveg": "Mindenképp"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "adamracz",
+            "szoveg": "Szia! Tudsz ajánlani egy jó Python-kurzust?"
+        },
+        {
+            "kitol": "adamracz",
+            "kinek": "adelgal",
+            "szoveg": "A hivatalos dokumentáció mellé a gyakorlófeladatok sokat segítenek"
+        },
+        {
+            "kitol": "adelgal",
+            "kinek": "adamracz",
+            "szoveg": "Köszi, megnézem"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "annakiss",
+            "szoveg": "Jössz holnap társasozni?"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "viktorgal",
+            "szoveg": "Igen, hányan leszünk?"
+        },
+        {
+            "kitol": "viktorgal",
+            "kinek": "annakiss",
+            "szoveg": "Eddig hatan"
+        },
+        {
+            "kitol": "annakiss",
+            "kinek": "viktorgal",
+            "szoveg": "Akkor viszek még egy játékot"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "zalanszabo",
+            "szoveg": "Megérkezett az új monitorod?"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "markpapp",
+            "szoveg": "Igen, ma próbáltam ki először"
+        },
+        {
+            "kitol": "markpapp",
+            "kinek": "zalanszabo",
+            "szoveg": "És bevált?"
+        },
+        {
+            "kitol": "zalanszabo",
+            "kinek": "markpapp",
+            "szoveg": "Teljesen, programozáshoz nagyon kényelmes"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "zsofialakatos",
+            "szoveg": "Szia, van jegyzeted a tegnapi óráról?"
+        },
+        {
+            "kitol": "zsofialakatos",
+            "kinek": "aronjuhasz",
+            "szoveg": "Igen, este feltöltöm a közös mappába"
+        },
+        {
+            "kitol": "aronjuhasz",
+            "kinek": "zsofialakatos",
+            "szoveg": "Nagyon köszönöm!"
+        },
+        {
+            "kitol": "adamracz",
+            "kinek": "eszterfeher",
+            "szoveg": "Szia!"
+        }
+    ],
+    "posts": [
+        {
+            "szerzo": "adamracz",
+            "szoveg": "asd",
+            "likeok": [
+                "adamracz"
+            ],
+            "valaszok": []
+        },
+        {
+            "szerzo": "ajoistenit",
+            "szoveg": "Teszt bejegyzés",
+            "likeok": [
+                "zsofialakatos",
+                "adamracz"
+            ],
+            "valaszok": [
+                {
+                    "szerzo": "zsofialakatos",
+                    "szoveg": "Teszt válasz"
+                },
+                {
+                    "szerzo": "adamracz",
+                    "szoveg": "Teszt Elek"
+                }
+            ]
+        },
+        {
+            "szerzo": "adamracz",
+            "szoveg": "Új bejegyzés",
+            "likeok": [],
+            "valaszok": []
+        }
+    ]
+}
