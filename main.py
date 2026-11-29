@@ -30,7 +30,7 @@ class Program:
                     print('\n[Hiba]: Érvénytelen választás!')
             else:
                 adat = self.adatkezeles.adat_beolvas()
-                uj_db = ertesitesek.olvasatlan_db(adat, self.jelenlegi_felhasznalo)
+                uj_db = notifications.olvasatlan_db(adat, self.jelenlegi_felhasznalo)
                 print(f'\n=====[POLYNEXORA - FŐOLDAL (Bejelentkezve: {self.jelenlegi_felhasznalo})]=====')
                 print('1. Keresés')
                 print('2. Ismerősök kezelése')
@@ -53,7 +53,7 @@ class Program:
                 elif valasztas == '5':
                     messages.Bejegyzesek(self.adatkezeles, self.jelenlegi_felhasznalo).execute()
                 elif valasztas == '6':
-                    ertesitesek.Ertesitesek(self.adatkezeles, self.jelenlegi_felhasznalo).execute()
+                    notifications.Ertesitesek(self.adatkezeles, self.jelenlegi_felhasznalo).execute()
                 elif valasztas == '7':
                     self.jelenlegi_felhasznalo = None
                     print('\n[Információ]: Sikeres kijelentkezés!')
