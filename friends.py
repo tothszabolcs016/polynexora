@@ -1,4 +1,5 @@
 import random
+from notifications import ertesit
 
 class Kereses:
 
@@ -103,10 +104,12 @@ class IsmerosokKezelese:
                         adat['user'][kerelmezo]['baratok'].append(self.jelenlegi_felhasznalo)
                         if self.jelenlegi_felhasznalo in adat['user'][kerelmezo]['baratjeloles']:
                             adat['user'][kerelmezo]['baratjeloles'].remove(self.jelenlegi_felhasznalo)
+                        ertesit(adat, kerelmezo, self.jelenlegi_felhasznalo, 'elfogadta az ismerős jelölését.')
                         self.adatkezeles.adat_mentes(adat)
                         print(f'\n[Információ]: Mostantól {kerelmezo} az ismerőse!')
                     elif dontes == '2':
                         felhasznalo_info['baratjeloles'].remove(kerelmezo)
+                        ertesit(adat, kerelmezo, self.jelenlegi_felhasznalo, 'elutasította az ismerős jelölését.')
                         self.adatkezeles.adat_mentes(adat)
                         print(f'\n[Információ]: {kerelmezo} kérelmét elutasította.')
                     elif dontes != '3':
@@ -126,6 +129,7 @@ class IsmerosokKezelese:
                     print(f'\n[Információ]: {celpont} felhasználónak már küldött ismerős jelölést.')
                 else:
                     adat['user'][celpont]['baratjeloles'].append(self.jelenlegi_felhasznalo)
+                    ertesit(adat, celpont, self.jelenlegi_felhasznalo, 'ismerősnek jelölte Önt.')
                     self.adatkezeles.adat_mentes(adat)
                     print('\n[Információ]: Ismerős kérelem sikeresen elküldve!')
 
@@ -152,6 +156,7 @@ class IsmerosAjanlo:
         ajanlasok = []
 
         for felhasznalonev, adatok in adat['user'].items():
+            # Kimarad: saját maga, a meglévő ismerősök és a függőben lévő kérelmek
             if (felhasznalonev == self.jelenlegi_felhasznalo
                     or felhasznalonev in sajat_baratok
                     or felhasznalonev in sajat['baratjeloles']
@@ -178,6 +183,7 @@ class IsmerosAjanlo:
             if pontszam > 0:
                 ajanlasok.append((pontszam, felhasznalonev, indokok))
 
+        # Keverés a rendezés előtt: azonos pontszámnál véletlenszerű a sorrend
         random.shuffle(ajanlasok)
         ajanlasok.sort(key=lambda ajanlas: ajanlas[0], reverse=True)
         return ajanlasok

@@ -1,3 +1,5 @@
+from notifications import ertesit, rovidit
+
 class Uzenetek:
     """ Az üzenetküldési és olvasási funkciót kezelő osztály. """
     
@@ -46,6 +48,7 @@ class Uzenetek:
                 adat['message'].append(
                     {'kitol': self.jelenlegi_felhasznalo, 'kinek': cimzett, 'szoveg': szoveg}    
                 )
+                ertesit(adat, cimzett, self.jelenlegi_felhasznalo, 'üzenetet küldött Önnek.')
                 self.adatkezeles.adat_mentes(adat)
                 print('\n[Információ]: Üzenet sikeresen elküldve!')
             
@@ -119,6 +122,8 @@ class Bejegyzesek:
                                 print('\n[Információ]: Like sikeresen visszavonva.')
                             else:
                                 kivalasztott['likeok'].append(self.jelenlegi_felhasznalo)
+                                ertesit(adat, kivalasztott['szerzo'], self.jelenlegi_felhasznalo,
+                                        f"kedvelte a bejegyzését: \"{rovidit(kivalasztott['szoveg'])}\"")
                                 print('\n[Információ]: Bejegyzés sikeresen like-olva.')
                             self.adatkezeles.adat_mentes(adat)
                         else:
@@ -131,10 +136,19 @@ class Bejegyzesek:
                             if not valasz_szoveg:
                                 print('\n[Figyelmeztetés]: A válasz nem lehet üres!')
                             else:
-                                bejegyzesek[int(sorszam) -1]['valaszok'].append({
+                                poszt = bejegyzesek[int(sorszam) - 1]
+                                poszt['valaszok'].append({
                                     'szerzo': self.jelenlegi_felhasznalo,
                                     'szoveg': valasz_szoveg
                                 })
+                                reszlet = rovidit(poszt['szoveg'])
+                                ertesit(adat, poszt['szerzo'], self.jelenlegi_felhasznalo,
+                                        f'válaszolt a bejegyzésére: "{reszlet}"')
+                                # A korábbi hozzászólók is értesítést kapnak
+                                hozzaszolok = {valasz['szerzo'] for valasz in poszt['valaszok']}
+                                for hozzaszolo in hozzaszolok - {poszt['szerzo']}:
+                                    ertesit(adat, hozzaszolo, self.jelenlegi_felhasznalo,
+                                            f'is hozzászólt ehhez a bejegyzéshez: "{reszlet}"')
                                 self.adatkezeles.adat_mentes(adat)
                                 print('\n[Információ]: Válasz sikeresen elküldve.')
                         else:
@@ -161,6 +175,10 @@ class Bejegyzesek:
                 }
 
                 adat['posts'].append(uj_poszt)
+                # Az új bejegyzésről a szerző ismerősei kapnak értesítést
+                for barat in adat['user'][self.jelenlegi_felhasznalo]['baratok']:
+                    ertesit(adat, barat, self.jelenlegi_felhasznalo,
+                            f'új bejegyzést tett közzé: "{rovidit(szoveg)}"')
                 self.adatkezeles.adat_mentes(adat)
                 print('\n[Információ]: Bejegyzés sikeresen közzétéve.')
 
