@@ -65,7 +65,8 @@ class IsmerosokKezelese:
             print('1. Jelenlegi ismerősök listája')
             print('2. Bejövő ismerős kérelmek')
             print('3. Ismerős jelölése')
-            print('4. Vissza a főmenübe')
+            print('4. Ismerős törlése')
+            print('5. Vissza a főmenübe')
 
             valasztas = input('\nKérem válasszon -> ').strip()
 
@@ -134,6 +135,35 @@ class IsmerosokKezelese:
                     print('\n[Információ]: Ismerős kérelem sikeresen elküldve!')
 
             elif valasztas == '4':
+                print('\n=====[ISMERŐS TÖRLÉSE]=====')
+                if not felhasznalo_info['baratok']:
+                    print('-> Még nincsenek ismerősei.')
+                    continue
+
+                for barat in felhasznalo_info['baratok']:
+                    print(f"-> {barat} ({adat['user'][barat]['teljes_nev']})")
+
+                torlendo = input('\nAdja meg a törlendő felhasználónevet (vagy hagyja üresen) -> ').strip()
+                if not torlendo:
+                    continue
+                if torlendo not in felhasznalo_info['baratok']:
+                    print('\n[Figyelmeztetés]: Nincs ilyen nevű ismerőse!')
+                    continue
+
+                megerosites = input(f'Biztosan törli {torlendo} felhasználót? (i/n) -> ').strip().lower()
+                if megerosites != 'i':
+                    print('\n[Információ]: A törlés megszakítva.')
+                    continue
+
+                felhasznalo_info['baratok'].remove(torlendo)
+                if self.jelenlegi_felhasznalo in adat['user'][torlendo]['baratok']:
+                    adat['user'][torlendo]['baratok'].remove(self.jelenlegi_felhasznalo)
+
+                ertesit(adat, torlendo, self.jelenlegi_felhasznalo, 'törölte Önt az ismerősei közül.')
+                self.adatkezeles.adat_mentes(adat)
+                print(f'\n[Információ]: {torlendo} törölve az ismerősei közül.')
+
+            elif valasztas == '5':
                 break
             else:
                 print('\n[Hiba]: Érvénytelen választás!')
