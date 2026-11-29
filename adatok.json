@@ -149,7 +149,14 @@
                 "viragfarkas",
                 "matekiss"
             ],
-            "baratjeloles": []
+            "baratjeloles": [],
+            "ertesitesek": [
+                {
+                    "szoveg": "Rácz Ádám (adamracz) új bejegyzést tett közzé: \"Teszt Elek\"",
+                    "idopont": "2026-11-29 14:03",
+                    "olvasott": false
+                }
+            ]
         },
         "petertakacs": {
             "teljes_nev": "Takács Péter",
@@ -455,7 +462,14 @@
                 "petravarga",
                 "markpapp"
             ],
-            "baratjeloles": []
+            "baratjeloles": [],
+            "ertesitesek": [
+                {
+                    "szoveg": "Rácz Ádám (adamracz) új bejegyzést tett közzé: \"Teszt Elek\"",
+                    "idopont": "2026-11-29 14:03",
+                    "olvasott": false
+                }
+            ]
         },
         "lilitorok": {
             "teljes_nev": "Török Lili",
@@ -684,7 +698,10 @@
             "baratjeloles": [
                 "viragfarkas",
                 "rekatakacs"
-            ]
+            ],
+            "ertesitesek": [],
+            "jelszo_so": "eccae656a6ada93e4c63b21317fe3a32",
+            "jelszo_hash": "a7da038750fc6ac61850d69b0148adf96b0a4cabf28433355904c6acda2eeea7458a9e05288d71bd8721f5d14654fab9a22729fb3bf78bfa1a322de195e0632c"
         },
         "emesebognar": {
             "teljes_nev": "Bognár Emese",
@@ -836,6 +853,13 @@
             ],
             "baratjeloles": [
                 "annakiss"
+            ],
+            "ertesitesek": [
+                {
+                    "szoveg": "Rácz Ádám (adamracz) új bejegyzést tett közzé: \"Teszt Elek\"",
+                    "idopont": "2026-11-29 14:03",
+                    "olvasott": false
+                }
             ]
         },
         "floraolah": {
@@ -2581,6 +2605,12 @@
         {
             "szerzo": "adamracz",
             "szoveg": "Új bejegyzés",
+            "likeok": [],
+            "valaszok": []
+        },
+        {
+            "szerzo": "adamracz",
+            "szoveg": "Teszt Elek",
             "likeok": [],
             "valaszok": []
         }
